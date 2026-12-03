@@ -164,7 +164,7 @@ pluralizeListTitles = false
     # (main-groupdocs.css) and scrollbars that follow the theme (custom.css).
     # Off for one page with front matter `docPreview: false`; for a whole product or platform put
     # `cascade: {docPreview: false}` in the front matter of its _index.md.
-    docPreview              = ["viewer/net", "viewer/python-net"]
+    docPreview              = ["viewer/net", "viewer/python-net", "merger/net", "merger/python-net"]
     # false = no "Compare / View input and output" button and dialog
     docPreviewCompare       = true
     # Files up to this size (MB) show as soon as their tab opens; a bigger one waits for "Show preview". Nothing
